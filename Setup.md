@@ -1,0 +1,55 @@
+# Setup
+There are two main ways to start working with this workshop.
+
+## (recommended) option 1: Google Colaboratory
+According to the project's main page:
+> Colaboratory is a Google research project created to help disseminate machine learning education and research
+
+It is free to use for education and research purposes and we will use it in our workshop. It enables us to work interactively with the Python code directly in your browser.
+
+### setup
+**step 1: download the repository to disk**
+1. open terminal
+2. `cd` to your working directory
+3. copy workshop contents to your disk:
+```bash
+$ git clone https://github.com/WUT-ML/appliedmldays_2018.git
+```
+
+Alternatively you can just go to the [workshop page](https://github.com/WUT-ML/appliedmldays_2018) on GitHub and click _clone or download_ to download entire repository.
+
+**step 2: setup Google Colaboratory**
+1. Log in to your [Google account](http://accounts.google.com/)
+2. Go to: [Google Colaboratory](https://colab.research.google.com/)
+3. Upload workshop notebooks
+
+At this point you are all set.
+
+:smiley:
+
+## option 2: local setup
+On the linux machine:
+1. open terminal
+2. cd to your working directory
+3. copy workshop contents to your disk:
+```bash
+$ git clone https://github.com/WUT-ML/appliedmldays_2018.git
+```
+4. create virtualenv:
+```bash
+$ virtualenv workshop -p python3.5
+```
+5. activate virtualenv:
+```bash
+$ source workshop/bin/activate
+```
+6. install required packages:
+```bash
+$ pip3 install -r requirements.txt
+```
+
+7. _(advanced Users only)_ Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. This might be used to browse raw data.
+
+At this point you are all set.
+
+:smiley:
