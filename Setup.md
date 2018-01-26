@@ -23,7 +23,7 @@ Alternatively you can just go to the [workshop page](https://github.com/WUT-ML/a
 2. Go to: [Google Colaboratory](https://colab.research.google.com/)
 3. Upload workshop notebook
 
-**step 3: download data
+**step 3: download data**
 Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
 
 At this point you are all set.
