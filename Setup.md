@@ -51,6 +51,12 @@ $ source workshop/bin/activate
 $ pip3 install -r requirements.txt
 ```
 
+7. start Jupyter notebook
+```bash
+`$ jupyter nbextension enable --py widgetsnbextension`
+jupyter notebook
+```
+
 ## Other remarks
 Advanced Users may want to Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. Fiji is a tool that will let you easily browse raw data.
 
