@@ -57,6 +57,8 @@ $ jupyter nbextension enable --py widgetsnbextension
 $ jupyter notebook
 ```
 
+*note that in case of issues try this command: * `jupyter nbextension enable --py widgetsnbextension --sys-prefix` and then `jupyter notebook`.
+
 ## Other remarks
 Advanced Users may want to Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. Fiji is a tool that will let you easily browse raw data.
 
