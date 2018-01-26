@@ -28,7 +28,7 @@ At this point you are all set.
 :smiley:
 
 ## option 2: local setup
-On the linux machine:
+We support only Ubuntu machines. If you are on other OS, we will try to figure out best solution for you.
 1. open terminal
 2. cd to your working directory
 3. copy workshop contents to your disk:
