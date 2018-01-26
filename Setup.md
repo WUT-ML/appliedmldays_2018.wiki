@@ -1,13 +1,13 @@
 # Setup
 There are two main ways to start working with this workshop.
 
-## (recommended) option 1: Google Colaboratory
+## (recommended) Option 1: Google Colaboratory
 According to the project's main page:
 > Colaboratory is a Google research project created to help disseminate machine learning education and research
 
 It is free to use for education and research purposes and we will use it in our workshop. It enables us to work interactively with the Python code directly in your browser.
 
-### setup
+### Setup
 **step 1: download the repository to disk**
 1. open terminal
 2. `cd` to your working directory
@@ -27,8 +27,8 @@ At this point you are all set.
 
 :smiley:
 
-## option 2: local setup
-We support only Ubuntu machines. If you are on other OS, we will try to figure out best solution for you.
+## Option 2: local setup
+This option is targeted towards users who are comfortable with command line, git, and source code handling. We support only Ubuntu machines. If you are on other OS, we will try to figure out best solution for you.
 1. open terminal
 2. cd to your working directory
 3. copy workshop contents to your disk:
