@@ -48,7 +48,8 @@ $ source workshop/bin/activate
 $ pip3 install -r requirements.txt
 ```
 
-7. _(advanced Users only)_ Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. This might be used to browse raw data.
+## Other remarks
+Advanced Users may want to Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. Fiji is a tool that will let you easily browse raw data.
 
 At this point you are all set.
 
