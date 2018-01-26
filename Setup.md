@@ -24,6 +24,7 @@ Alternatively you can just go to the [workshop page](https://github.com/WUT-ML/a
 3. Upload workshop notebook
 
 **step 3: download data**
+
 Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
 
 At this point you are all set.
@@ -32,32 +33,38 @@ At this point you are all set.
 
 ## Option 2: local setup
 This option is targeted towards users who are comfortable with command line, git, and source code handling. We support only Ubuntu machines. If you are on other OS, we will try to figure out best solution for you.
+
+**step 1: download the repository to disk**
 1. open terminal
 2. cd to your working directory
 3. copy workshop contents to your disk:
 ```bash
 $ git clone https://github.com/WUT-ML/appliedmldays_2018.git
 ```
-4. create virtualenv:
+
+**step 2: setup local environment**
+1. create virtualenv:
 ```bash
 $ virtualenv workshop -p python3.5
 ```
-5. activate virtualenv:
+2. activate virtualenv:
 ```bash
 $ source workshop/bin/activate
 ```
-6. install required packages:
+3. install required packages:
 ```bash
 $ pip3 install -r requirements.txt
 ```
-
-7. start Jupyter notebook
+4. start Jupyter notebook
 ```bash
 $ jupyter nbextension enable --py widgetsnbextension
 $ jupyter notebook
 ```
-
 _note that in case of issues try this command:_ `jupyter nbextension enable --py widgetsnbextension --sys-prefix` and then `jupyter notebook`.
+
+**step 3: download data**
+
+Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
 
 ## Other remarks
 Advanced Users may want to Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. Fiji is a tool that will let you easily browse raw data.
