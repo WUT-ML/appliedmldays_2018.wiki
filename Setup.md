@@ -8,7 +8,15 @@ According to the project's main page:
 It is free to use for education and research purposes and we will use it in our workshop. It enables us to work interactively with the Python code directly in your browser.
 
 ### Setup
-**step 1: download the repository to disk**
+**step 1: download and install Google Chrome**
+1. go to [Google Chrome](https://www.google.com/chrome/) web page.
+2. follow Google's installation instructions.
+
+**step 2: download data**
+
+Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
+
+**step 3: download the repository to disk**
 1. open terminal
 2. `cd` to your working directory
 3. copy workshop contents to your disk:
@@ -18,14 +26,10 @@ $ git clone https://github.com/WUT-ML/appliedmldays_2018.git
 
 Alternatively you can just go to the [workshop page](https://github.com/WUT-ML/appliedmldays_2018) on GitHub and click _clone or download_ to download entire repository.
 
-**step 2: setup Google Colaboratory**
+**step 4: setup Google Colaboratory**
 1. Log in to your [Google account](http://accounts.google.com/)
 2. Go to: [Google Colaboratory](https://colab.research.google.com/)
-3. Upload workshop notebook
-
-**step 3: download data**
-
-Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
+3. Upload workshop notebook (downloaded with the repository)
 
 At this point you are all set.
 
