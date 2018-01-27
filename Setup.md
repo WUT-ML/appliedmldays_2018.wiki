@@ -29,7 +29,7 @@ Alternatively you can just go to the [workshop page](https://github.com/WUT-ML/a
 **step 4: setup Google Colaboratory**
 1. Log in to your [Google account](http://accounts.google.com/)
 2. Go to: [Google Colaboratory](https://colab.research.google.com/)
-3. Upload workshop notebook (downloaded with the repository)
+3. Upload workshop notebook (see previous step)
 
 At this point you are all set.
 
