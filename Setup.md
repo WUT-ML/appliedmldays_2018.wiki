@@ -14,7 +14,7 @@ It is free to use for education and research purposes and we will use it in our 
 
 **step 2: download data**
 
-Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
+Download from here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
 
 **step 3: download the repository to disk**
 1. open terminal
