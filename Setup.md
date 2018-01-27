@@ -38,7 +38,11 @@ At this point you are all set.
 ## Option 2: local setup
 This option is targeted towards users who are comfortable with command line, git, and source code handling. We support only Ubuntu machines. If you are on other OS, we will try to figure out best solution for you.
 
-**step 1: download the repository to disk**
+**step 1: download data**
+
+Download from here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
+
+**step 2: download the repository to disk**
 1. open terminal
 2. cd to your working directory
 3. copy workshop contents to your disk:
@@ -46,7 +50,7 @@ This option is targeted towards users who are comfortable with command line, git
 $ git clone https://github.com/WUT-ML/appliedmldays_2018.git
 ```
 
-**step 2: setup local environment**
+**step 3: setup local environment**
 1. create virtualenv:
 ```bash
 $ virtualenv workshop -p python3.5
@@ -66,9 +70,6 @@ $ jupyter notebook
 ```
 _note that in case of issues try this command:_ `jupyter nbextension enable --py widgetsnbextension --sys-prefix` and then `jupyter notebook`.
 
-**step 3: download data**
-
-Zebrafish imaging data is available for download here: [dataset](https://drive.google.com/drive/folders/1JshaFCm-QZ0txzX--YCOcx-Fra1liOoF?usp=sharing).
 
 ## Other remarks
 Advanced Users may want to Install [Fiji](https://fiji.sc/#download): image processing package implemented in Java. Fiji is a tool that will let you easily browse raw data.
