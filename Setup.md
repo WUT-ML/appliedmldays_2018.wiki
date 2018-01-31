@@ -65,8 +65,8 @@ $ pip3 install -r requirements.txt
 ```
 4. start Jupyter notebook
 ```bash
-$ jupyter -m nbextension enable --py widgetsnbextension
-$ jupyter -m notebook
+$ python -m jupyter nbextension enable --py widgetsnbextension
+$ python -m jupyter notebook
 ```
 _note that in case of issues try this command:_ `jupyter nbextension enable --py widgetsnbextension --sys-prefix` and then `jupyter notebook`.
 
