@@ -62,7 +62,10 @@ $ source workshop/bin/activate
 3. install required packages:
 ```bash
 $ pip3 install -r requirements.txt
+$ pip3 install libtiff==0.4.2
 ```
+You install `libtiff` in the separate command becausethis library has custom requirements.
+
 4. start Jupyter notebook
 ```bash
 $ python -m jupyter nbextension enable --py widgetsnbextension
