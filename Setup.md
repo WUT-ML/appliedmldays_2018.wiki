@@ -64,7 +64,7 @@ $ source workshop/bin/activate
 $ pip3 install -r requirements.txt
 $ pip3 install libtiff==0.4.2
 ```
-You install `libtiff` in the separate command becausethis library has custom requirements.
+You install `libtiff` separately because this library has custom requirements.
 
 4. start Jupyter notebook
 ```bash
